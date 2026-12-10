@@ -193,7 +193,7 @@ defaults:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ['robots.txt']
+  exclude: ['robots.txt', 'index.html', 'assets/home/*']
   uglifier_args:
     harmony: true
 
