@@ -3,7 +3,7 @@
   contents:
     - title: PhD - Computer Animation, Robotics
       institution: Seoul National University
-      year: 2022 - present
+      year: 2022 - 2027 (expected)
       # description:
       #   - Description 1.
       #   - Description 2.
@@ -47,7 +47,7 @@
       #     contents:
       #       - Sub-description 1.
       #       - Sub-description 2.
-    - title: AI Researcher
+    - title: Research Scientist
       institution: LG AI Research, Republic of Korea
       year: 2022.01 - 2022.07
       # description:
@@ -67,6 +67,19 @@
       #     contents:
       #       - Sub-description 1.
       #       - Sub-description 2.
+
+- title: Teaching Assistant
+  type: list
+  contents:
+    - Computer Graphics Programming (24'-fall)
+    - 3D Computer Vision Track for AI Experts (Samsung, 21'-summer)
+    - Signals and Systems (20'-spring)
+    - Korean Course (for Keio University Exchange Students, 18'-summer)
+
+- title: Academic Service
+  type: list
+  contents:
+    - "Reviewer: AAAI, ICCV, CVPR, SIGGRAPH, SIGGRAPH Asia, TVCG, PG, MIG, ICRA"
 
 - title: Honors and Awards
   type: time_table
